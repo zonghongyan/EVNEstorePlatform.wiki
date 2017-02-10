@@ -2,9 +2,9 @@
 
 ### 文档
 
-* [ ]  [iOS指纹识别登录流程及实现](http://www.jianshu.com/p/67fd93408517)
-
 * [ ]  [iOS APP框架搭建简析](http://www.jianshu.com/p/89e25c288d76)
+
+* [ ]  [iOS指纹识别登录流程及实现](http://www.jianshu.com/p/67fd93408517)
 
 * [ ]  [CocoaPods工作原理及使用中遇到的问题](http://www.jianshu.com/p/f089fae248c1)
 
