@@ -2,7 +2,7 @@
 
 ### 文档
 
-* [ ]  [iOS APP框架搭建简析](http://www.jianshu.com/p/89e25c288d76)
+* [x]  [iOS APP框架搭建简析](http://www.jianshu.com/p/89e25c288d76)
 
 * [ ]  [iOS指纹识别登录流程及实现](http://www.jianshu.com/p/67fd93408517)
 
