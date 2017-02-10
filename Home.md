@@ -25,4 +25,4 @@ Email: `renboan@aliyun.com`
 ##### 简书
 
 简书博客会持续发布作者最新动态/实战项目等文章，欢迎访问
-![1486717184.png](http://upload-images.jianshu.io/upload_images/949086-95d7b1d6b0ddcd9f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![简书.png](https://github.com/zonghongyan/EVNEstorePlatform/blob/master/jianshu.png)
